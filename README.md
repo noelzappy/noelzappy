@@ -1,32 +1,26 @@
-# Hi, I'm Emmanuel (Zappy) 👋
+# Hi, I'm Emmanuel
 
-Software engineer and founder. I build backend and payment infrastructure for African markets — mostly in **Go** and **TypeScript**.
+Senior product engineer from Ghana, strongest in backend and payments. I build in **TypeScript** and **Go** on **PostgreSQL**, and I ship the web and mobile apps on top.
 
-## What I'm doing now
+[Website](https://noelzappy.dev) · [CV](https://noelzappy.dev/emmanuel-yeboah-cv.pdf) · me@noelzappy.dev
 
-- **Co-founder & CTO, [Pavex Technologies](https://pavexinc.com)** — fintech company I co-founded. Products: **[SusuPaa](https://susupaa.com)** (digitised susu savings and lending for collectors, cooperatives and microfinance institutions — ₵12.5M+ in successful deposits, custom double-entry ledger, non-custodial by design), **Tripli** (goal-based travel savings, launching late 2026), and **54node** (one API for every payment rail in Africa).
+## What I've done
+
+- **SusuPaa**: co-founder & CTO at [Pavex Technologies](https://pavexinc.com). I wrote the double-entry ledger behind ₵12.5M+ in successful deposits and lead the engineering team. [How it works](https://noelzappy.dev/projects/susupaa-platform)
+- **RBL**: moved 170,000 users from PHP and MySQL to Node.js and PostgreSQL with no downtime. [How I did it](https://noelzappy.dev/writing/how-i-migrated-170k-users-from-php-to-node-js-without-stopping-the-world)
+- **Hakanow**: a hackathon platform with an AI agent that stops for a person before anything risky. [Read more](https://noelzappy.dev/projects/hakanow)
+- **Before that**: Hubtel and Built, both in Ghanaian fintech.
 
 ## Open source
 
-- **[fleet](https://github.com/noelzappy/fleet)** — Go CLI to stand up, run and supervise a multi-model coding-agent fleet on a VPS. GitHub Issues stay the source of truth; `fleet sync` mirrors work in and state back out as labels. MIT, pre-release.
-- **remotepad** — open-source Remote Mouse alternative: your phone as a trackpad/keyboard for Linux, macOS and Windows. Go daemon + PWA client, TLS WebSocket transport, pairing.
-- **Voltax** — TypeScript SDK unifying African payment gateways (MTN MoMo, Paystack, Flutterwave, Hubtel and friends).
-
-## Background
-
-- Full-stack, backend-leaning. Deep in African payment infrastructure: MTN MoMo, Paystack, Flutterwave, Hubtel, Fineract.
-- Shipped production fintech at scale — including a zero-downtime migration of 170,000 users and a multi-provider payments SDK.
-- Previously: Hubtel, Built Financial Technologies, Fetch Agent / Common Wealth, RBL Matchmaking.
-- Interests: distributed systems, agentic AI systems, and infrastructure for markets that get ignored by default.
+- **[voltax](https://github.com/noelzappy/voltax)**: one TypeScript interface for five African payment gateways. Used in SusuPaa production.
+- **[vemphy/vc](https://github.com/vemphy/vc)**: verify signed documents in TypeScript and Go, against the same test claims.
+- **[tripwire](https://github.com/noelzappy/tripwire)**: checks every LLM response before the user sees it, as middleware or a proxy.
+- **[fleet](https://github.com/noelzappy/fleet)**: a Go CLI that runs coding agents from several vendors on one repo, each reviewed by another. Pre-release.
+- **[remotepad](https://github.com/noelzappy/remotepad)**: your phone as a trackpad and keyboard for Linux, macOS and Windows.
 
 ## Stack
 
-`Go` `TypeScript` `Python` `Node.js` `React` `React Native / Expo` `PostgreSQL` `Redis`
+TypeScript, Go, Node.js, PostgreSQL, Redis, React, Next.js, React Native, Expo
 
-## Work with me
-I take contract work on payments, ledgers, backend reliability, and AI agents. me@noelzappy.dev
-
-## Contact
-
-- 🌐 [noelzappy.dev](https://noelzappy.dev)
-- ✉️ me@noelzappy.dev
+The best way to reach me about a role or a project is [me@noelzappy.dev](mailto:me@noelzappy.dev).
