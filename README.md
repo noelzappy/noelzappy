@@ -14,7 +14,7 @@ Senior product engineer from Ghana, strongest in backend and payments. I build i
 ## Open source
 
 - **[voltax](https://github.com/noelzappy/voltax)**: one TypeScript interface for five African payment gateways. Used in SusuPaa production.
-- **[qerr](https://github.com/noelzappy/qerr)**: drafts a month of social posts from facts a person has confirmed, and people approve every post.
+- **[qerr](https://github.com/noelzappy/qerr)**: drafts a month of social posts from facts a person has confirmed, and people approve every post. Publishes SusuPaa's posts.
 - **[vemphy/vc](https://github.com/vemphy/vc)**: verify signed documents in TypeScript and Go, against the same test claims.
 - **[tripwire](https://github.com/noelzappy/tripwire)**: checks every LLM response before the user sees it, as middleware or a proxy.
 - **[fleet](https://github.com/noelzappy/fleet)**: a Go CLI that runs coding agents from several vendors on one repo, each reviewed by another. Pre-release.
