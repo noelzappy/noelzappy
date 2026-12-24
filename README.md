@@ -6,7 +6,7 @@ Senior product engineer from Ghana, strongest in backend and payments. I build i
 
 ## What I've done
 
-- **SusuPaa**: co-founder & CTO at [Pavex Technologies](https://pavexinc.com). I wrote the double-entry ledger behind ₵12.5M+ in successful deposits and lead the engineering team. [How it works](https://noelzappy.dev/projects/susupaa-platform)
+- **SusuPaa**: co-founder & CTO at [Pavex Technologies](https://pavexinc.com). I wrote the double-entry ledger behind $1M+ (₵12.5M+) in successful deposits and lead the engineering team. [How it works](https://noelzappy.dev/projects/susupaa-platform)
 - **RBL**: moved 170,000 users from PHP and MySQL to Node.js and PostgreSQL with no downtime. [How I did it](https://noelzappy.dev/writing/how-i-migrated-170k-users-from-php-to-node-js-without-stopping-the-world)
 - **Hakanow**: a hackathon platform with an AI agent that stops for a person before anything risky. [Read more](https://noelzappy.dev/projects/hakanow)
 - **Before that**: Hubtel and Built, both in Ghanaian fintech.
